@@ -9,9 +9,6 @@ export const HeroSection = () => {
     >
       <div className="container max-w-4xl mx-auto text-center z-10">
         <div className="space-y-6">
-          <p className="text-primary font-medium tracking-widest uppercase text-sm opacity-0 animate-fade-in">
-            Management Associate · Digital Transformation
-          </p>
 
           <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
             <span className="opacity-0 animate-fade-in">Hi, I'm </span>
@@ -23,9 +20,6 @@ export const HeroSection = () => {
             </span>
           </h1>
 
-          <h2 className="text-xl md:text-2xl font-semibold opacity-0 animate-fade-in-delay-2">
-            Software Engineer | Data & Technology Enthusiast
-          </h2>
 
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
             NIT Andhra Pradesh graduate working at the intersection of
